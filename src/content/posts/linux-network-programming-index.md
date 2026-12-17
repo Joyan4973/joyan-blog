@@ -1,7 +1,7 @@
 ---
 title: "Linux 网络编程学习索引"
 published: 2026-08-28T00:00:00Z
-updated: 2026-08-28T00:00:00Z
+updated: 2026-12-17T00:00:00Z
 description: "Linux 网络编程系列学习索引，按网络基础、数据库、IM 聊天系统、Linux 工具与文件系统、内存管理五个阶段整理文章。"
 image: ""
 tags:
@@ -21,7 +21,7 @@ lang: zh_CN
 
 本系列采用“一个主题一篇文章”的方式记录学习过程。独立文章便于按日期更新、搜索和复习；本页则按学习阶段集中整理全部内容，避免在主页逐篇查找。
 
-目前共整理 28 篇文章，全部内容分为五个阶段。
+本系列已完结，共 28 篇文章，分为五个阶段。
 
 ## 第一阶段：网络基础（1～7）
 
@@ -62,8 +62,6 @@ lang: zh_CN
 26. [Linux 文件 I/O 与 ext2 文件系统](/posts/linux-network-programming-26-linux-file-io-ext2-filesystem/)
 27. [Linux 文件系统：目录操作、VFS 与文件描述符复制](/posts/linux-network-programming-27-linux-filesystem-vfs-dup/)
 
-## 第五阶段：内存管理（28～）
+## 第五阶段：内存管理（第 28 篇）
 
 28. [Windows 内存管理：分页、分段与页面置换](/posts/linux-network-programming-28-windows-memory-management/)
-
-后续内容会继续按编号追加到相应阶段。本页只提供学习路线和文章入口，详细内容仍保留在各篇独立文章中。
